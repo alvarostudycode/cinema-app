@@ -1,0 +1,219 @@
+:root {
+    --fundo: #f8fafc;
+    --superficie: #ffffff;
+    --texto: #1e293b;
+    --texto-suave: #475569;
+    --borda: #e2e8f0;
+    --primaria: #e74c3c;
+    --primaria-hover: #c0392b;
+    --secundaria: #0f172a;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    display: flex;
+    flex-direction: column;
+    line-height: 1.5;
+}
+
+.contentor,
+.container {
+    width: 100%;
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+header {
+    background-color: var(--superficie);
+    border-bottom: 1px solid var(--borda);
+    padding: 0.9rem 0;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+header nav strong {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--texto);
+    white-space: nowrap;
+}
+
+header nav strong a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.topo-botoes {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.topo-link {
+    display: inline-block;
+    padding: 0.5rem 0.95rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    color: var(--texto);
+    background-color: #f1f5f9;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.topo-link:hover {
+    background-color: #e2e8f0;
+    color: var(--secundaria);
+}
+
+.topo-link[aria-current="page"] {
+    background-color: var(--primaria);
+    color: #ffffff;
+}
+
+main.contentor,
+main.container {
+    flex: 1 0 auto;
+    padding-top: 2rem;
+    padding-bottom: 3.5rem;
+}
+
+.hero {
+    background-color: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    margin-bottom: 2.25rem;
+}
+
+.hero h1 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+.hero p {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    color: var(--texto-suave);
+}
+
+.painel-botoes {
+    display: flex;
+    justify-content: center;
+    gap: 0.85rem;
+    flex-wrap: wrap;
+}
+
+.botao,
+.botao:visited,
+.cartao a.botao,
+.cartao p a.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.6rem 1.1rem;
+    border-radius: 6px;
+    background-color: var(--primaria);
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: var(--primaria-hover);
+}
+
+.botao-secundario {
+    background-color: var(--secundaria);
+    color: #ffffff !important;
+}
+
+.botao-secundario:hover {
+    background-color: #1e293b;
+}
+
+.grelha {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.cartao {
+    background-color: var(--superficie);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 1.35rem;
+}
+
+footer {
+    margin-top: auto;
+    background-color: var(--superficie);
+    border-top: 1px solid var(--borda);
+    padding: 1.5rem 0;
+    text-align: center;
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+.cartao h3 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+}
+
+.cartao h3 a,
+.cartao p a:not(.botao) {
+    color: var(--primaria);
+    text-decoration: none;
+}
+
+.cartao h3 a:hover,
+.cartao p a:not(.botao):hover {
+    text-decoration: underline;
+}
+
+.cartao p {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+}
+
+.cartao-acoes {
+    margin-top: 1rem;
+    margin-bottom: 0;
+}
+
+.botao-pequeno {
+    padding: 0.35rem 0.75rem;
+    font-size: 0.85rem;
+}
