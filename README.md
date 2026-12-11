@@ -8,9 +8,9 @@ cd cinema-app
 
 Executar o comando "composer install" para instalar todas as dependências necessárias para o projeto funcionar. De notar que pode demorar algum tempo a instalar os auto-load files. 
 
-Após isso: Executar "Copy-Item .env.example .env"  para criar o ficheiro .env, onde ficam guardadas as configurações locais do projeto. Alterar a db connection para DB_CONNECTION=mysql e DB_DATABASE=cinema_app, e o nome da app (facultativo) para APP_NAME="Cinema App".
+Após isso: Executar "Copy-Item .env.example .env"  para criar o ficheiro .env, onde ficam guardadas as configurações locais do projeto. Alterar(caso ainda não esteja, mas deve já estar por causa do env.example) , a db connection para DB_CONNECTION=mysql e DB_DATABASE=cinema_app, e o nome da app (facultativo) para APP_NAME="Cinema App" .
 
-Executar "php artisan key:generate" para gerar a chave de segurança necessária.
+Executar "php artisan key:generate" para gerar a chave de segurança necessária. ( Não roda sem isto).
 
 Abrir o XAMPP e iniciar o MySQL e Apache. Depois, entrar no phpMyAdmin através de http://localhost/phpmyadmin e criar uma base de dados com o nome cinema_app.
 
