@@ -12,7 +12,7 @@ Após isso: Executar "cp .env.example .env" para criar o ficheiro .env, onde fic
 
 Executar "php artisan key:generate" para gerar a chave de segurança necessária.
 
-Abrir o XAMPP e iniciar o MySQL. Depois, entrar no phpMyAdmin através de http://localhost/phpmyadmin e criar uma base de dados com o nome cinema_app.
+Abrir o XAMPP e iniciar o MySQL e Apache. Depois, entrar no phpMyAdmin através de http://localhost/phpmyadmin e criar uma base de dados com o nome cinema_app.
 
 Executar "php artisan migrate:fresh --seed" para criar as tabelas necessárias e inserir os filmes e realizadores de exemplo na base de dados.
 
