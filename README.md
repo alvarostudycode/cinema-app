@@ -1,0 +1,19 @@
+Primeiro, abrir o terminal (CMD ou PowerShell), entrar na pasta onde queremos guardar o projeto e executar o seguinte comando:
+
+git clone https://github.com/alvarostudycode/cinema-app.git
+
+Após isso, entrar na pasta do projeto (caso não se tenha entrado no diretorio):
+
+cd cinema-app
+
+Executar o comando "composer install" para instalar todas as dependências necessárias para o projeto funcionar
+
+Após isso: Executar "cp .env.example .env" para criar o ficheiro .env, onde ficam guardadas as configurações locais do projeto. Alterar a db connection para DB_CONNECTION=mysql e DB_DATABASE=cinema_app, e o nome da app (facultativo) para APP_NAME="Cinema App".
+
+Executar "php artisan key:generate" para gerar a chave de segurança necessária.
+
+Abrir o XAMPP e iniciar o MySQL. Depois, entrar no phpMyAdmin através de http://localhost/phpmyadmin e criar uma base de dados com o nome cinema_app.
+
+Executar "php artisan migrate:fresh --seed" para criar as tabelas necessárias e inserir os filmes e realizadores de exemplo na base de dados.
+
+E então por fim, executar "php artisan serve" para iniciar o servidor.
