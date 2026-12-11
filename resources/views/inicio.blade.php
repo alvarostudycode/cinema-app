@@ -19,7 +19,7 @@
     @else
         <div class="grelha">
             @foreach($filmesDestaque as $filme)
-                <x-cartao-filme :filme="$filme" />
+                <x-cartao-filme :filme="$filme" :destaque="true" />
             @endforeach
         </div>
     @endif

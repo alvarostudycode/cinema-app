@@ -9,7 +9,9 @@
 
     <div class="cartao" style="margin-bottom: 2rem; padding: 2rem;">
         <h1 style="margin-top: 0;">Realizador: {{ $realizador->nome }}</h1>
-        <p><strong>Nacionalidade:</strong> {{ $realizador->nacionalidade }}</p>
+        <p style="{{ $realizador->biografia ? 'margin-bottom: 0.5rem;' : 'margin-bottom: 0;' }}">
+            <strong>Nacionalidade:</strong> {{ rtrim($realizador->nacionalidade, '.') }}.
+        </p>
         @if($realizador->biografia)
             <p style="margin-bottom: 0;"><strong>Biografia:</strong> {{ $realizador->biografia }}</p>
         @endif
